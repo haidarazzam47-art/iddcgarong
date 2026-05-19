@@ -1,0 +1,343 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aktifitas Kuliah | IDDC</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#002117",
+                        "secondary-container": "#fed488",
+                        "tertiary-fixed-dim": "#d3c5aa",
+                        "on-primary-container": "#80bea6",
+                        "inverse-primary": "#95d3ba",
+                        "secondary-fixed": "#ffdea5",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f3f4f5",
+                        "on-surface-variant": "#404944",
+                        "on-background": "#191c1d",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#221b0a",
+                        "primary-container": "#064e3b",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-primary-fixed-variant": "#0b513d",
+                        "primary-fixed": "#b0f0d6",
+                        "primary-fixed-dim": "#95d3ba",
+                        "tertiary-fixed": "#f0e1c5",
+                        "outline": "#707974",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#4c432f",
+                        "error": "#ba1a1a",
+                        "secondary": "#775a19",
+                        "surface-bright": "#f8f9fa",
+                        "surface-variant": "#e1e3e4",
+                        "outline-variant": "#bfc9c3",
+                        "surface-dim": "#d9dadb",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "background": "#f8f9fa",
+                        "on-secondary-fixed": "#261900",
+                        "surface-container-high": "#e7e8e9",
+                        "on-surface": "#191c1d",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-tint": "#2b6954",
+                        "inverse-surface": "#2e3132",
+                        "tertiary": "#352d1a",
+                        "on-tertiary-fixed-variant": "#4f4631",
+                        "on-tertiary-container": "#bdb096",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary": "#003527",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-container": "#785a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-line { border: none !important; }
+        .glass-nav { backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-secondary-container">
+<!-- Top Navigation -->
+<nav class="bg-surface/80 dark:bg-slate-900/80 backdrop-blur-md docked full-width top-0 z-50 flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto tonal-shift bg-emerald-50/50 dark:bg-emerald-950/20 sticky">
+<div class="text-2xl font-bold text-emerald-900 dark:text-emerald-50 tracker-tighter font-headline">
+<img alt="IDDC Logo" class="h-10 md:h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhtbwhUeCTP-m_3GYiJsLeLmeWORkcDb6FjbTg1U87tAnLVxdSEYB5BAlnHqxbK_xsY_uxc_62yAhZIUibPNP0dSs9TA4HSHrviwQe0LClmJPyW_7VIisN4CI_LlocmuH2AYsIRpK8lKElIAtWq18EDruXeRiLE7yQ-auxpoKQZuSN21-SfP1gNl3uomb9JCb4FnLUGTS8VLr_hAWfw45zcJbDhJxD_GUZ3Pap4ELL4RbVYCcD45PITfP6d7Y2dUnchYukyOeQO7Q"/>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="index.html">Home</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="profil.html">Profil</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-emerald-900 dark:text-emerald-400 border-b-2 border-amber-600 pb-1" href="aktifitas.html">Aktifitas</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="ekstra.html">Ekstra</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="pmb.html">PMB</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="font-manrope text-sm tracking-tight font-semibold text-slate-600 hover:text-emerald-800">Alumni</button>
+<a href="karya.html"  class="bg-primary text-on-primary px-6 py-2 rounded-DEFAULT font-headline font-bold scale-102 hover:opacity-90 transition-all">Karya</a>
+</div>
+</nav>
+<main class="max-w-screen-2xl mx-auto">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-end p-8 md:p-16 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Modern minimalist library interior with large glass windows and students collaborating in a serene, high-end architectural space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJrOnZt6h2094At2v78O_762MJ-i5JILDR68t3k27SyNdTeKA-8YllgkdoOQVTYeSWrP8gk7r0PVa0ve_hvnqX9jetBm2qvw_iZw6XbekGBsZFsfv476bKta42TwW9aqfewIWzNlP1t7r_gbhONAJJ--MgYVHUR5aeFUx5Z4qv-AcJ84CTWodOLG_Kp8mMTSKBAq7ZW5D-t3Hgacjb6MlwrkcvmqCbFZe3Y7IWuLshbrAPYz7mZFIoO5tsmjAWDRCc0WU4RggbP_I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-3xl">
+<span class="text-secondary-fixed font-label text-sm tracking-[0.2em] mb-4 block">DINAMIKA AKADEMIK</span>
+<h1 class="text-white text-5xl md:text-7xl font-headline font-extrabold tracking-tight mb-6">Membangun Narasi Visual Dakwah Modern.</h1>
+<p class="text-on-primary-container text-lg md:text-xl max-w-xl">Eksplorasi kreativitas tanpa batas yang menggabungkan nilai-nilai spiritual dengan teknologi desain mutakhir.</p>
+</div>
+</section>
+<!-- Curriculum Bento Grid -->
+<section class="py-24 px-8 md:px-16">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="text-primary text-4xl font-headline font-bold mb-4">Kurikulum Unggulan</h2>
+<p class="text-on-surface-variant text-lg">Tiga pilar utama pendidikan di IDDC yang dirancang untuk mencetak komunikator visual masa depan dengan kedalaman spiritual.</p>
+</div>
+<div class="text-primary/5 text-8xl font-headline font-black select-none hidden md:block">01</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<!-- Graphic Design -->
+<div class="md:col-span-7 bg-surface-container-low rounded-lg p-8 relative overflow-hidden group">
+<div class="relative z-10 h-full flex flex-col">
+<span class="bg-primary text-on-primary w-fit px-4 py-1 rounded-full text-xs font-bold mb-6">CORE PROGRAM</span>
+<h3 class="text-3xl font-headline font-bold text-primary mb-4">Graphic Design</h3>
+<p class="text-on-surface-variant max-w-md mb-8">Penguasaan tipografi, branding, dan layouting dengan fokus pada identitas visual institusi Islam kontemporer.</p>
+<div class="mt-auto grid grid-cols-2 gap-4">
+<div class="bg-white/50 backdrop-blur p-4 rounded-lg">
+<span class="block font-headline font-bold text-primary">48 SKS</span>
+<span class="text-xs text-on-surface-variant">Desain Fundamental</span>
+</div>
+<div class="bg-white/50 backdrop-blur p-4 rounded-lg">
+<span class="block font-headline font-bold text-primary">Professional</span>
+<span class="text-xs text-on-surface-variant">Certification Ready</span>
+</div>
+</div>
+</div>
+<div class="absolute right-[-10%] bottom-[-10%] opacity-10 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-[300px] text-primary">palette</span>
+</div>
+</div>
+<!-- Multimedia Animation -->
+<div class="md:col-span-5 bg-primary-container text-on-primary-container rounded-lg p-8 flex flex-col">
+<h3 class="text-2xl font-headline font-bold mb-4">Multimedia Animation</h3>
+<p class="text-sm opacity-80 mb-8">Transformasi pesan dakwah ke dalam media bergerak, 3D environment, dan visual storytelling yang memukau.</p>
+<div class="flex-grow rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="High-end 3D character workstation showing complex digital sculpting with warm studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2L9w4CDANrPrGuWzZ3bYFyjRxnlqAvoUy7n7c3ev2tw-x-ad7n0V84I35lfbTWuTkDgWrq-eNnTiGMrgEGTy4Z1RooC_SYrEG8QFzZL4mjma5_fLXkg3opuVB7sgkDVipk5S-pAScFowqjfrbgV-KLqpaf2sULMQP3aYNWceRqXvjheuu6iYT3ZgGMYiujj4b6PORCvqv3SPrb5ssz8sWLoieJFBZ3pbJvqR0_av4hKriWCa5x9c9TuEQbqWqW78d4v7RN3HeC2k"/>
+</div>
+<button class="w-full bg-secondary-container text-on-secondary-container py-3 font-bold rounded-lg hover:scale-[1.02] transition-transform">Eksplorasi Kurikulum</button>
+</div>
+<!-- Islamic Da'wah Strategy -->
+<div class="md:col-span-12 bg-secondary text-on-secondary rounded-lg p-8 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="max-w-xl">
+<h3 class="text-2xl font-headline font-bold mb-2">Islamic Da'wah Strategy</h3>
+<p class="opacity-90">Memahami psikologi audiens modern dan strategi komunikasi digital yang etis dan berdampak luas bagi umat.</p>
+</div>
+<div class="flex gap-4">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-secondary bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young professional academic smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmJZ6Lep_StXkA9R0ZO2SxBzRUdK4ENX1Hx26sQEcBPB9dcWchjitSJx5RvlrwfsLg6DJG-J_kjV1HuHCklb_qxq_gQQ_Q4RZ2WdodmS5SWsIo6WmTsOi9sonv8TbawBUT183A_9mreSRm8ahVTwgu0zT8UlgsxxcdRLWjHPOtmowzxLryDvUKBL4LCwWnpu7rHJs9iwooTetMboLcO_UPCU4rNkdOq8g5DhheCr5pi4SKL7hnDb89kSkEZ211L_lh9SLDzQSoaOI"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-secondary bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a female lecturer in formal attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPqZIH2aoX7SsM9lqnw4vs3ZcaFb4mOZOjAdqCQVzYregxbM5tIsmXmNn_1OPMmmAsBKWUWCaYlGz9x3bCchrqwdDiXnxcWUD91RBdWe8cw7PJkwMJd9m02I1KTVKHw16HWrP1i2Mc8qkKP3gAnUkbJpDpmYEfltRjW1QPUSOpWYf2-6_ezoapnRn2ZJkJLCO4IeEO-CClHCEzlb6si1gz0wbT1ORqcSiDi74EtJplOCBDDCzN3uGKZQGjCkeSVLE5T2UmvlF-sEg"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-secondary bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a middle-aged scholar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsa-XVmIg5tmaWg2Tpss6_K-0BfDHYQ2bB-RqzCEITqu6lcQSmY0Um9ndDPRz-bcpqJOlvVSYm6dl_ZM7pClWDzjlHJLYJQGSIaMmQvtSfqOPmQMK4laql0vmlekPBjeQQuFjDHeByKgTcIbssKNwC3qsnamy3dE3n3sZ17bxAz9ObkvCKk7GF7HRg1urqKWh0CAZktqSvscWYLgTHGFR80dtsSZfbfoeJdKot2pw6WHtwD1UKIYT7CiDjYQwr_2n3qaQs9_onhfE"/>
+</div>
+</div>
+<span class="text-xs font-bold self-center">DIAJAR OLEH 12 PAKAR STRATEGI</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Lecture Schedule Grid -->
+<section class="bg-surface-container-low py-24 px-8 md:px-16">
+<div class="max-w-screen-xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-primary text-4xl font-headline font-bold mb-4">Jadwal Kuliah Pekan Ini</h2>
+<p class="text-on-surface-variant">Rancangan waktu yang presisi untuk keseimbangan antara teori, praktik, dan spiritualitas.</p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="text-left text-primary font-headline">
+<th class="p-6 border-b-2 border-outline-variant">Waktu</th>
+<th class="p-6 border-b-2 border-outline-variant">Senin</th>
+<th class="p-6 border-b-2 border-outline-variant">Selasa</th>
+<th class="p-6 border-b-2 border-outline-variant">Rabu</th>
+<th class="p-6 border-b-2 border-outline-variant">Kamis</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<tr class="group hover:bg-white transition-colors">
+<td class="p-6 font-bold text-on-surface-variant">08:00 - 10:00</td>
+<td class="p-6">
+<div class="bg-emerald-50 p-3 rounded-lg border-l-4 border-primary">
+<span class="block font-bold text-primary">Typography I</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Lab Desain 01</span>
+</div>
+</td>
+<td class="p-6">
+<div class="bg-amber-50 p-3 rounded-lg border-l-4 border-secondary">
+<span class="block font-bold text-secondary">Fiqh Dakwah</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Ruang Teologi</span>
+</div>
+</td>
+<td class="p-6">
+<div class="bg-slate-100 p-3 rounded-lg border-l-4 border-outline">
+<span class="block font-bold text-on-surface">Creative Writing</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Auditorium</span>
+</div>
+</td>
+<td class="p-6">
+<div class="bg-emerald-50 p-3 rounded-lg border-l-4 border-primary">
+<span class="block font-bold text-primary">Motion Graphics</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Lab Animasi</span>
+</div>
+</td>
+</tr>
+<tr class="group hover:bg-white transition-colors">
+<td class="p-6 font-bold text-on-surface-variant">10:30 - 12:30</td>
+<td class="p-6">
+<div class="bg-slate-100 p-3 rounded-lg border-l-4 border-outline">
+<span class="block font-bold text-on-surface">Art History</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Ruang 204</span>
+</div>
+</td>
+<td class="p-6">
+<div class="bg-emerald-50 p-3 rounded-lg border-l-4 border-primary">
+<span class="block font-bold text-primary">Digital Illustration</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Lab Desain 02</span>
+</div>
+</td>
+<td class="p-6">
+<div class="bg-amber-50 p-3 rounded-lg border-l-4 border-secondary">
+<span class="block font-bold text-secondary">Psychology of Color</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Ruang Teori</span>
+</div>
+</td>
+<td class="p-6">
+<div class="bg-slate-100 p-3 rounded-lg border-l-4 border-outline">
+<span class="block font-bold text-on-surface">UI/UX Design</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Lab 01</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Atmosphere Gallery -->
+<section class="py-24 px-8 md:px-16 overflow-hidden">
+<div class="flex justify-between items-center mb-12">
+<h2 class="text-primary text-4xl font-headline font-bold">Galeri Aktivitas &amp; Atmosfer</h2>
+<button class="flex items-center gap-2 text-primary font-bold hover:underline">
+                    Lihat Semua
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="md:col-span-2 md:row-span-2 h-[500px] rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Wide shot of a bright, contemporary classroom with wooden furniture, indoor plants, and students focused on their laptops" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsJ6rdg9ctsJT1C20uWU8CLkg1nuTQpsJQzmSzikeO3mawcQDxJxMKkAaSIdqbvVBag8Ah9AN2VE9mzQ_LJMBP6FOOqlxnGHkLDGK9QI1EUXxAamuuL_aqPAir9uus8XNm9VRmE6ubOM1nMz5WP2LefeAVakbnuCDk9nIz2yuhOEajKReXphB782mWYKUETIi13EeLaqfTJ0neewiz-Dm1trrxojbW9qtokKrhUtoCKwzOc5VUHXOKdniwTF7A75GwsLuRRmbYDjU"/>
+</div>
+<div class="h-[242px] rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Close-up of a student sketching geometric patterns on a tablet with a digital stylus in a sunlit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKIegNq29THedX74uzuHKvTz0GrrKlquD21UmkNM91vA4kEe8hLng3W7GAXqX3FpG-fgQFXY3Xmo33vqwHHlW5oHZ2WYvGBbRnl-bWn4GTTWKMwj3x2ByHFDd7OAEayA_nI15XtXNPtwmxoAaOSO3xj0-fwRF53rciDfOI6m-RoY0U71KCPpuTjGt7NV4H-Yqo5xyAHV6lZpjIFk9DyIAzKa4GZ74UWLKKb5-Ohx0MgQFAXqtMJ5-HGczW8X40zVLAbCPthXgCqR8"/>
+</div>
+<div class="h-[242px] rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Students gathering around a large table for a collaborative design critique session with post-it notes and sketches" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeCOADN9cdmj5KtWConGCDCKlD8e7T2M5Lvlehvi1sUmOYDNYX8Sc2xEgUsr_ShriTdQtlwcWjixDfb02jDpYRx7a-qC01YqWuWoW0eGZmG1oVUDvXlrJDpWK8o2KVFFcwWOS26eZfLgO919kCk483VUJ5FMZa98WYDLW0tQMwJVZUIYb7wyVEThdnh6nTaMk0qi81d6NrmBEh_lbtshabxmgenMotlfjaT-xtBzjBr3Q_X2IvrWc7JONisDIe3qYWZbqqnCmepUc"/>
+</div>
+<div class="h-[242px] rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Elegant architectural detail of the college hallway with Islamic geometric shadow patterns cast by the sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUHMh9ety2Ps8q6ADaCoYI3G2Zzm9ETC-SLyf0IxQDbJejv_0xk3FSn1mobJA2rR-px442Mel-gDCQVQDaIDvoCTIci7kagnT7sBgEAclHBIxXYFBlO3bjh9-hVLdOWngbMBuEBqqJyXxs4OJdWhQYbDkOSGJP5yNeKIU-q2eJOPFLsdGdyMfB3x0BTjtx1WpVAoK8VBR1s-gzI64nwKnG-evthv2J4j6sKbhFoANQ8lA596XFhJIIUzc6JA_ATQTsVU_gJ4wADzc"/>
+</div>
+<div class="h-[242px] rounded-lg overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Group of students smiling while presenting a multimedia project in a modern lecture hall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLn7pPGL7L-r81yX8BoELYG0chjU2wvfSryOsMuXmv_851VkL5DwOQkC_syRTfFRCpRuIk06X8psDtIAHrzCtatukrxc_IwCQbwdIFITJKeoDBHWcjoCbUhgLFdDrDjBCOnTw6itqdzmHpF6dHv-CggnDr0CpcVtvhkSKko2nX2YHfbPbowvRzEJsqvnfud5lKbODN3Y6JAdSn91tCmBeK1qEm8wzogz6ibLDxHPDZKtySarGf4Z9Ko0avEvnralTSnU8sSxmhiZQ"/>
+</div>
+</div>
+</section>
+<!-- CTA / Portal Section -->
+<section class="py-24 px-8 md:px-16">
+<div class="bg-primary rounded-lg p-12 md:p-24 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="absolute inset-0 opacity-5 pointer-events-none">
+<svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<pattern height="10" id="grid" patternunits="userSpaceOnUse" width="10">
+<path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"></path>
+</pattern>
+<rect fill="url(#grid)" height="100" width="100"></rect>
+</svg>
+</div>
+<div class="relative z-10 max-w-xl">
+<h2 class="text-white text-4xl font-headline font-bold mb-4">Siap Memulai Perjalanan Kreatifmu?</h2>
+<p class="text-on-primary-container text-lg">Akses Portal Akademik untuk melihat silabus lengkap, jadwal personal, dan galeri karya mahasiswa terbaik.</p>
+</div>
+<div class="relative z-10 flex flex-col gap-4 w-full md:w-auto">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-bold text-lg hover:translate-y-[-2px] transition-transform shadow-xl shadow-black/20">Login Mahasiswa</button>
+<button class="border border-white/20 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition-colors">Unduh Prospektus</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 w-full mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-12 py-16 border-t border-emerald-100/20 max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-4">
+<img alt="IDDC Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhtbwhUeCTP-m_3GYiJsLeLmeWORkcDb6FjbTg1U87tAnLVxdSEYB5BAlnHqxbK_xsY_uxc_62yAhZIUibPNP0dSs9TA4HSHrviwQe0LClmJPyW_7VIisN4CI_LlocmuH2AYsIRpK8lKElIAtWq18EDruXeRiLE7yQ-auxpoKQZuSN21-SfP1gNl3uomb9JCb4FnLUGTS8VLr_hAWfw45zcJbDhJxD_GUZ3Pap4ELL4RbVYCcD45PITfP6d7Y2dUnchYukyOeQO7Q"/>
+<p class="font-plus-jakarta text-xs tracking-wide text-slate-500 max-w-xs">Pusat pendidikan kreatif berbasis nilai-nilai keislaman untuk mencetak generasi visioner.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-emerald-900">Program</h4>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Graphic Design</a>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Multimedia Animation</a>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Da'wah Strategy</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-emerald-900">Institusi</h4>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Hubungi Kami</a>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Kebijakan Privasi</a>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Akreditasi</a>
+<a class="font-plus-jakarta text-xs tracking-wide text-slate-500 hover:text-emerald-700 transition-all underline decoration-transparent hover:decoration-emerald-700" href="#">Karir</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-emerald-900">Portal</h4>
+<div class="flex items-center gap-3 bg-emerald-50 p-4 rounded-lg">
+<span class="material-symbols-outlined text-emerald-900">school</span>
+<div>
+<span class="block text-[10px] font-bold text-emerald-900">IDDC PORTAL</span>
+<span class="block text-[10px] text-emerald-700">Academic Gateway</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-12 py-6 border-t border-slate-200 text-center">
+<p class="font-plus-jakarta text-xs tracking-wide text-slate-500">Â© 2024 Islamic Design &amp; Dakwah College. Built for the Modern Madrasa.</p>
+</div>
+</footer>
+</body></html>

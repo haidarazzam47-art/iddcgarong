@@ -1,0 +1,306 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#002117",
+                    "secondary-container": "#fed488",
+                    "tertiary-fixed-dim": "#d3c5aa",
+                    "on-primary-container": "#80bea6",
+                    "inverse-primary": "#95d3ba",
+                    "secondary-fixed": "#ffdea5",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f3f4f5",
+                    "on-surface-variant": "#404944",
+                    "on-background": "#191c1d",
+                    "surface": "#f8f9fa",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#221b0a",
+                    "primary-container": "#064e3b",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-primary-fixed-variant": "#0b513d",
+                    "primary-fixed": "#b0f0d6",
+                    "primary-fixed-dim": "#95d3ba",
+                    "tertiary-fixed": "#f0e1c5",
+                    "outline": "#707974",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#edeeef",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4c432f",
+                    "error": "#ba1a1a",
+                    "secondary": "#775a19",
+                    "surface-bright": "#f8f9fa",
+                    "surface-variant": "#e1e3e4",
+                    "outline-variant": "#bfc9c3",
+                    "surface-dim": "#d9dadb",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "background": "#f8f9fa",
+                    "on-secondary-fixed": "#261900",
+                    "surface-container-high": "#e7e8e9",
+                    "on-surface": "#191c1d",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-tint": "#2b6954",
+                    "inverse-surface": "#2e3132",
+                    "tertiary": "#352d1a",
+                    "on-tertiary-fixed-variant": "#4f4631",
+                    "on-tertiary-container": "#bdb096",
+                    "inverse-on-surface": "#f0f1f2",
+                    "primary": "#003527",
+                    "surface-container-highest": "#e1e3e4",
+                    "on-secondary-container": "#785a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .hero-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.5 12.5L45 15l-12.5 2.5L30 30l-2.5-12.5L15 15l12.5-2.5z' fill='%23003527' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-background">
+<!-- Top Navigation Bar -->
+<nav class="bg-surface/80 dark:bg-slate-900/80 backdrop-blur-md docked full-width top-0 z-50 flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto tonal-shift bg-emerald-50/50 dark:bg-emerald-950/20 sticky">
+<div class="text-2xl font-bold text-emerald-900 dark:text-emerald-50 tracker-tighter font-headline flex items-center">
+<img alt="IDDC Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhtbwhUeCTP-m_3GYiJsLeLmeWORkcDb6FjbTg1U87tAnLVxdSEYB5BAlnHqxbK_xsY_uxc_62yAhZIUibPNP0dSs9TA4HSHrviwQe0LClmJPyW_7VIisN4CI_LlocmuH2AYsIRpK8lKElIAtWq18EDruXeRiLE7yQ-auxpoKQZuSN21-SfP1gNl3uomb9JCb4FnLUGTS8VLr_hAWfw45zcJbDhJxD_GUZ3Pap4ELL4RbVYCcD45PITfP6d7Y2dUnchYukyOeQO7Q"/>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="index.html">Home</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="profil.html">Profil</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="aktifitas.html">Aktifitas</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="ekstra.html">Ekstra</a>
+<a class="font-manrope text-sm tracking-tight font-semibold text-slate-600 dark:text-slate-400 hover:text-emerald-800 transition-colors" href="pmb.html">PMB</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="font-manrope text-sm tracking-tight font-semibold text-slate-600 hover:text-emerald-800">Alumni</button>
+<a href="karya.html"  class="bg-primary text-on-primary px-6 py-2 rounded-DEFAULT font-headline font-bold scale-102 hover:opacity-90 transition-all border-b-2 border-amber-600">Karya</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="min-h-screen max-w-screen-2xl mx-auto">
+<!-- Hero Section: Editorial Style -->
+<section class="px-8 max-w-screen-2xl mx-auto mb-20 hero-pattern py-20 rounded-xl bg-emerald-50/50">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7">
+<span class="label-md text-secondary font-bold tracking-[0.2em] mb-4 block">PORTFOLIO DIGITAL</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-primary leading-tight tracking-tighter mb-6">
+                        Manifestasi Dakwah Melalui Visual.
+                    </h1>
+<p class="text-lg text-on-surface-variant max-w-xl leading-relaxed mb-10">
+                        Koleksi kurasi karya kreatif santri IDDC. Menyatukan kedalaman spiritual dengan kecanggihan desain modern untuk syiar Islam di era digital.
+                    </p>
+<div class="flex space-x-4">
+<button class="px-8 py-3 bg-primary text-on-primary rounded-lg font-semibold hover:scale-105 transition-transform duration-300">Eksplorasi Karya</button>
+<button class="px-8 py-3 bg-secondary-container text-on-secondary-container rounded-lg font-semibold hover:scale-105 transition-transform duration-300">Tentang Kurikulum</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container rounded-lg overflow-hidden relative z-10 shadow-2xl">
+<img alt="featured work" class="w-full h-full object-cover" data-alt="Modern Islamic geometric poster with gold foil details and elegant Arabic calligraphy on a deep emerald background with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx6X7J-PFb5J-dskJHBnTlWCOIqd2uEplpcPe5sAp9L9igr6WmqjDD51mN7UCNjIquwWDz-YJMVvcrIHJrnQ7Bwpgz-oKBxd9kSKnnRXkk0lS2vhkdcxa3Oi0woz0EDUSP0P1_nhEUSc6hEvlZQZLbG3SVp5gGtul2fhPtXx_tGioSwCGKwOzb57MeyMdKDXCLQYkiI1Rv3s75VA7guyM_P8XcLeIj8DTC3sEDbCoEe93eRDcFAMK6BGbrc2gK2yQKXmWUGgW3O-E"/>
+</div>
+<div class="absolute -bottom-8 -left-8 w-48 h-48 bg-amber-400/20 rounded-full blur-3xl z-0"></div>
+</div>
+</div>
+</section>
+<!-- Filtering System -->
+<section class="px-8 max-w-screen-2xl mx-auto mb-12">
+<div class="flex flex-wrap items-center gap-3">
+<button class="px-6 py-2 bg-primary text-on-primary rounded-full text-sm font-semibold">Semua Karya</button>
+<button class="px-6 py-2 bg-surface-container text-on-surface-variant rounded-full text-sm font-semibold hover:bg-emerald-100 transition-colors">Poster Dakwah</button>
+<button class="px-6 py-2 bg-surface-container text-on-surface-variant rounded-full text-sm font-semibold hover:bg-emerald-100 transition-colors">Motion Graphics</button>
+<button class="px-6 py-2 bg-surface-container text-on-surface-variant rounded-full text-sm font-semibold hover:bg-emerald-100 transition-colors">Brand Identity</button>
+<button class="px-6 py-2 bg-surface-container text-on-surface-variant rounded-full text-sm font-semibold hover:bg-emerald-100 transition-colors">Campaign Digital</button>
+<div class="ml-auto flex items-center bg-surface-container px-4 py-2 rounded-lg">
+<span class="material-symbols-outlined text-outline mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm p-0 w-48" placeholder="Cari santri atau judul..." type="text"/>
+</div>
+</div>
+</section>
+<!-- Bento Grid Portfolio -->
+<section class="px-8 max-w-screen-2xl mx-auto mb-32">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- New Artwork Card 1: Calendar 2026 -->
+<div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-lg bg-surface-container-low shadow-sm">
+<div class="aspect-square relative overflow-hidden">
+<img alt="Kalender Akademik 2026" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ujta1NQNqHM1Fl4dt5NU4wmwFDzpU9r3Hbdfs25bboCMDWu6POz6O27eObI_WuAqYark0OExOUfzGFXuk3_oWLonwNg1MaIc7ef1agws4eQSgH_0dCtEy7EQawexiikRFm_6dhOYmH3SJW1tgLPck1wiDZTIs0052WOU7wgdn1GiT7ivWy_3SfIcIiiVGGdHwFtpaZPySnZOUVT-pzyOwLDrzLDI_JPiupvdyKw5E2h6QfxK50xact6zvqCHnxKZnedApOhlrxdog"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+<span class="text-amber-400 font-label text-xs tracking-widest mb-2">LAYOUT DESIGN</span>
+<h3 class="text-2xl font-headline font-bold text-white mb-4">Kalender Akademik 2026</h3>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full border-2 border-amber-400 p-0.5">
+<img alt="Avatar" class="rounded-full w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOr-m5QPCTPgHL26Nv9vU28yoacKJ_xV6lchyPOhPOIg1N8zaDwnQWDiXSy2wdj7ZeA2q0hkAnuUwUvdr17OpKd8xZHEGztuSnwkTNx0nIUE3FG5p9_1xWlHb0HCA3IsTjUZTARD27dffqi57dCKpAgtxAYlg3L0oAjwTxStd6bmn_pkj0gcl5k419jWao-NJYSl9rfKDq1XYjZT7VcWqDz_LOg4xMxzXy1a7eBqvOWpAjX8WiZHrrk6ru4AA3x1E1JloelmERq5w"/>
+</div>
+<span class="ml-3 text-white font-semibold">Zaidan Ahmad</span>
+</div>
+</div>
+</div>
+</div>
+<!-- New Artwork Card 2: Coffee Art -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container-low shadow-sm">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img alt="Desain Kemasan Kopi Modern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uhF200LySJgL_zgeJjTz6OirTXmmiGvWDclR7qPkXMd_YveEyxsoJhRzM87hjf6nnqCvlrCYlsT_69cemEjKcruourevXrJG560BZdHHN2XOqSEY9VSwyTRFIcEHCzYUDz1B7uSj6eCzEP_vyx6kF1CxLfxoJVp46_TAE2DzWRQcv_aETKUuiQqHUpwkwbkr9S_Jk5NIGND1mTmgIVf19fpqpFtTmtkupGsaAQYPqlR-J44mZJr8Z4BUec8_ZbBqSG6X-aoBtH5"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 px-4 py-2 rounded-full text-primary font-bold text-sm">Lihat Detail</span>
+</div>
+</div>
+<div class="p-4">
+<h4 class="font-headline font-bold text-primary truncate">Desain Kemasan Kopi Modern</h4>
+<p class="text-xs text-on-surface-variant">Fikri Haikal â€¢ Brand Identity</p>
+</div>
+</div>
+<!-- New Artwork Card 3: Ramadhan Kareem -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container-low shadow-sm">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img alt="Poster Dakwah Ramadhan" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ujd2hggjN-Tx9VvlcUTyzNMibfpfrhoPEec4VO3haE584mXSLiQKa8ay-apa19wuGluGi9vBaajubSXzGtFt8It3ItlCHPkMqXIeALIOcuj50BmknjG_i1GVEEFDX3HCpfe3WCMu4s1tfPP9ZzqMgYYnley493nNXOjET411ouo7TQ8Y-Lz2feOAfCSsy_Pv6oYmBRXbtvKePsukLELE_KCDcyKtGRqH_4hrSRztmdV85TO0k_5tOTmK0wTcEDFvE60Nge3xQVH_Q"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 px-4 py-2 rounded-full text-primary font-bold text-sm">Lihat Detail</span>
+</div>
+</div>
+<div class="p-4">
+<h4 class="font-headline font-bold text-primary truncate">Poster Dakwah Ramadhan</h4>
+<p class="text-xs text-on-surface-variant">Azmhr â€¢ Digital Campaign</p>
+</div>
+</div>
+<!-- Horizontal Card (Remaining from original for balance) -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-lg bg-surface-container-low shadow-sm">
+<div class="aspect-[21/9] relative overflow-hidden">
+<img alt="Concept Art" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Ethereal abstract digital painting with soft glowing lights and cosmic Islamic architectural elements in a twilight atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQxG_lesP7Q0vJtLnfU5VLAFg6f6CrRgkIst_GIVjRliyAaDLOchcqQVmj82mEp5Vac4WHlkoa-qxw2asb8KwFZPbV9UMQCtTmcoOis5FKH69t6NKx4Wfu2KOitnaYddxo6066AuW28JiZzFSqFG-qebXwqLpymxj9WxJkg2uRJJJQL3TxI3Let4AyAQs1fut7_3xUrAhAPIOXD850JdXlLqCo-557KEJW7vIyjbHrHQt2BrEj2HghYuhpAdAgYBoF1fp2QnvzM24"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-transparent p-8 flex flex-col justify-center">
+<h3 class="text-2xl font-headline font-bold text-white mb-2">Cahaya di Ujung Pena</h3>
+<p class="text-white/80 text-sm max-w-xs">Eksperimen visual menggunakan AI dan teknik lukis digital untuk interpretasi ayat-ayat pilihan.</p>
+<span class="mt-4 text-amber-400 font-bold text-xs uppercase tracking-widest">Karya Kolektif Angkatan X</span>
+</div>
+</div>
+</div>
+<!-- Regular Card 3 (Remaining from original) -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container-low shadow-sm">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img alt="Infographic" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Clean infographic design with elegant icons and professional layout explaining Islamic history using a soft neutral color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAelcnVUouqgKhy6ap7gVmv726XgHzpH14WZQ0v-iSyBmP30q3pYUO8tRu8C3hm6Uy9EWEbt9eTGD4A-izlSfBCJXDNtEN698kQj9NMHaQmiOEXB9BT74PhXTJWfLKLQ8ApKlv1fU1h8jzi56FFqr89BZe2ayJmN6okd7CdnOMgc3AEopRUCet4j1KS_-VIYmIhfi9E1BsV6tHeydIip88aOCAAn9RmWaR1G80x-BYoqMUmRWwia6m_AL9GRAAUw7VJu0DmR9HIQjo"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 px-4 py-2 rounded-full text-primary font-bold text-sm">Lihat Detail</span>
+</div>
+</div>
+<div class="p-4">
+<h4 class="font-headline font-bold text-primary truncate">Sejarah Khulafaur Rasyidin</h4>
+<p class="text-xs text-on-surface-variant">Zahra Al-Batul â€¢ Infographic</p>
+</div>
+</div>
+<!-- Regular Card 4 (Remaining from original) -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container-low shadow-sm">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img alt="3D Art" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="3D architectural visualization of a modern open-air mosque with floating prayer spaces and integrated garden elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx2_mv6VrT-iKtI1IiIt59TixJk-6SDG6YmqZbB0jawqtfQxxIe5Yhe4-SUX74k0juVn1fCwftTguI3QI367ImdHMHYWw5UNn36ppJZ-GzOO2cqYXxXvu_deta3Ls3XFHHFqRQckB4YTlzRXcF_II7qGbW_nSpVDt27fmNviiWwdC-ADh6vuFaijduBN2MvqMHF22ofVNDuQ_c91hDCFWkPJaF9P9GKK9qs29t7ikRuN-FCN93IVe30RUCsS9HqKJVyDAbNoPv9i0"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 px-4 py-2 rounded-full text-primary font-bold text-sm">Lihat Detail</span>
+</div>
+</div>
+<div class="p-4">
+<h4 class="font-headline font-bold text-primary truncate">Virtual Masjid Concept</h4>
+<p class="text-xs text-on-surface-variant">Farhan Aziz â€¢ 3D Design</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Artistic Call to Action -->
+<section class="bg-emerald-950 text-emerald-50 py-24 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10">
+<svg class="w-full h-full fill-current" viewbox="0 0 100 100">
+<path d="M50 0 L100 50 L50 100 L0 50 Z"></path>
+</svg>
+</div>
+<div class="max-w-4xl mx-auto px-8 text-center relative z-10">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold mb-8 tracking-tight">Ingin Menjadi Kreator Peradaban Berikutnya?</h2>
+<p class="text-xl text-emerald-200/80 mb-12 leading-relaxed">
+                    Bergabunglah dengan IDDC dan asah bakat kreatifmu dengan landasan spiritual yang kokoh. 
+                    Mari ciptakan karya yang tak hanya indah di mata, namun juga menyejukkan jiwa.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-amber-500 hover:bg-amber-600 text-emerald-950 px-10 py-4 rounded-lg font-bold transition-all shadow-xl shadow-amber-500/20">Daftar PMB 2024</button>
+<button class="border border-emerald-500 hover:bg-emerald-900 px-10 py-4 rounded-lg font-bold transition-all">Unduh Panduan Karya</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-12 py-16 border-t border-emerald-100/20 max-w-screen-2xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-manrope font-black text-emerald-900 dark:text-emerald-100 text-xl mb-6"><img alt="IDDC Logo" class="h-12 w-auto object-contain mb-6" src="https://lh3.googleusercontent.com/aida/ADBb0uhtbwhUeCTP-m_3GYiJsLeLmeWORkcDb6FjbTg1U87tAnLVxdSEYB5BAlnHqxbK_xsY_uxc_62yAhZIUibPNP0dSs9TA4HSHrviwQe0LClmJPyW_7VIisN4CI_LlocmuH2AYsIRpK8lKElIAtWq18EDruXeRiLE7yQ-auxpoKQZuSN21-SfP1gNl3uomb9JCb4FnLUGTS8VLr_hAWfw45zcJbDhJxD_GUZ3Pap4ELL4RbVYCcD45PITfP6d7Y2dUnchYukyOeQO7Q"/></div>
+<p class="font-plus-jakarta text-xs tracking-wide text-slate-500 mb-6 leading-loose">
+                    Islamic Design &amp; Dakwah College adalah institusi pendidikan yang fokus pada pengembangan bakat kreatif santri melalui teknologi dan seni visual modern.
+                </p>
+<div class="flex space-x-4">
+<span class="material-symbols-outlined text-emerald-700 cursor-pointer">social_leaderboard</span>
+<span class="material-symbols-outlined text-emerald-700 cursor-pointer">public</span>
+<span class="material-symbols-outlined text-emerald-700 cursor-pointer">video_library</span>
+</div>
+</div>
+<div>
+<h5 class="font-manrope font-bold text-emerald-900 mb-6 text-sm">Navigasi</h5>
+<ul class="space-y-4 font-plus-jakarta text-xs tracking-wide text-slate-500">
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Hubungi Kami</li>
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Kebijakan Privasi</li>
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Akreditasi</li>
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Karir</li>
+</ul>
+</div>
+<div>
+<h5 class="font-manrope font-bold text-emerald-900 mb-6 text-sm">Program Kami</h5>
+<ul class="space-y-4 font-plus-jakarta text-xs tracking-wide text-slate-500">
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Desain Komunikasi Visual</li>
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Motion &amp; Animasi</li>
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Fotografi Jurnalistik</li>
+<li class="hover:text-emerald-700 cursor-pointer transition-colors">Dakwah Digital</li>
+</ul>
+</div>
+<div>
+<h5 class="font-manrope font-bold text-emerald-900 mb-6 text-sm">Newsletter</h5>
+<p class="font-plus-jakarta text-xs tracking-wide text-slate-500 mb-4">
+                    Dapatkan update terbaru tentang karya santri dan info pendaftaran.
+                </p>
+<div class="flex">
+<input class="bg-surface-container border-none text-xs rounded-l-lg w-full focus:ring-1 focus:ring-emerald-500" placeholder="Email Anda" type="email"/>
+<button class="bg-primary text-white px-4 py-2 rounded-r-lg">
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-emerald-50 dark:bg-emerald-900/10 px-12 py-6 text-center">
+<p class="font-plus-jakarta text-xs tracking-wide text-slate-500 dark:text-slate-400">
+                Â© 2024 Islamic Design &amp; Dakwah College. Built for the Modern Madrasa.
+            </p>
+</div>
+</footer>
+</body></html>
